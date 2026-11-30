@@ -42,6 +42,107 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    slug: "student-accommodation-ux-research",
+    title: "Student Accommodation — UX Research Repository",
+    subtitle: "Student Accommodation Near College",
+    description:
+      "An evidence-based UX research study examining how college students discover, evaluate, verify, and select off-campus accommodation.",
+    tags: ["UX Research", "Survey", "Interviews", "Affinity Mapping", "Journey Mapping"],
+    color: "accent",
+    liveUrl: "/documents/student-accommodation-ux-research.pdf",
+    logic:
+      "Accommodation decisions are shaped by social trust, fragmented information, hidden costs, outdated listings, and physical verification. The research treats trust as an end-to-end journey rather than a single listing feature.",
+    highlights: [
+      "29 Survey Responses",
+      "9 Semi-structured Interviews",
+      "Current-state Journey",
+      "Concept Opportunities",
+    ],
+    caseStudy: {
+      projectType: "Discovery UX Research",
+      duration: "September 2026",
+      role: "UX Researcher / Collaborative Research Team",
+      bannerTagline:
+        "Understanding how students find and verify PGs, private hostels, and shared flats near college",
+      problemStatement:
+        "College students must navigate fragmented listings, social recommendations, brokers, visits, chats, maps, and total-cost uncertainties to select off-campus accommodation. The challenge was to understand which factors influence discovery and trust, and where the process breaks down.",
+      targetUsers: [
+        "College students seeking nearby off-campus accommodation",
+        "Students comparing PGs, private hostels, and shared flats",
+        "International or out-of-city students with limited local networks",
+      ],
+      researchInsights: [
+        "Friends, classmates, brokers, seniors, WhatsApp, and social networks are the strongest discovery channels.",
+        "Rent and distance from college lead decision-making, with cleanliness, food, safety, roommates, deposits, rules, Wi-Fi, and transport also influencing choices.",
+        "Headline rent is rarely the true cost once brokerage, deposits, maintenance, utilities, food, and other charges are included.",
+        "Photos and listing information can be outdated or differ from reality; physical visits remain important for verification.",
+        "Students build trust through recent social evidence, resident experiences, and in-person checks rather than platform claims alone.",
+      ],
+      solution: [
+        "Synthesize survey responses, interview findings, reported behavior, and secondary evidence into a shared research repository.",
+        "Map the current student journey from initial need and discovery through comparison, verification, booking, and move-in.",
+        "Organize findings into affinity themes, an empathy map, and How Might We statements.",
+        "Define opportunity areas for college-centered discovery, verification freshness, total-cost breakdowns, recent media, resident evidence, and standardized comparisons.",
+      ],
+      designSystem: {
+        colors: [
+          { name: "Research Teal", value: "#14B8A6", usage: "Primary research themes and trust signals" },
+          { name: "Decision Violet", value: "#8B5CF6", usage: "Journey stages and opportunity areas" },
+          { name: "Evidence Amber", value: "#F59E0B", usage: "Risks, gaps, and verification alerts" },
+        ],
+        typography: [
+          "Clear, accessible headings for research synthesis",
+          "Consistent labels for survey, interview, and secondary evidence",
+        ],
+      },
+      features: [
+        {
+          title: "Evidence-based Repository",
+          description: "Organizes survey findings, interview themes, secondary research, and limitations in one traceable study.",
+        },
+        {
+          title: "Affinity & Empathy Synthesis",
+          description: "Distills fragmented behavior into needs, motivations, frustrations, and decision factors.",
+        },
+        {
+          title: "Current-state Journey",
+          description: "Shows how students discover, compare, verify, and complete accommodation decisions.",
+        },
+        {
+          title: "Opportunity Definition",
+          description: "Frames concepts for freshness, verification, true-cost comparison, resident evidence, and visit planning.",
+        },
+      ],
+      screens: ["Survey Analysis", "Interview Repository", "Affinity Map", "Empathy Map", "Current-state Journey"],
+      beforeAfter: [
+        {
+          before: "Listings present headline rent and potentially outdated or edited media",
+          after: "Evidence-led concepts prioritize recent media, freshness, and complete cost breakdowns",
+        },
+        {
+          before: "Students collect information across chats, calls, listings, maps, and personal networks",
+          after: "Standardized comparisons bring location, cost, amenities, and resident evidence into one decision view",
+        },
+        {
+          before: "Trust depends on individual brokers and informal recommendations",
+          after: "Verification signals combine social evidence, listing history, and in-person visit checks",
+        },
+      ],
+      outcome: [
+        "Created a structured repository of 29 survey responses and 9 interviews.",
+        "Identified rent, distance, verification, hidden costs, availability, and social trust as central decision factors.",
+        "Defined opportunity areas for a more trustworthy student-housing decision experience.",
+        "Established next steps for 3–5 live contextual observations and prototype testing.",
+      ],
+      learnings: [
+        "Trust is built across the full journey, not by a listing feature alone.",
+        "Qualitative themes, survey patterns, and secondary evidence need to be communicated without overstating one another.",
+        "The small survey and interview sample is directional, not representative of all college students.",
+        "Recommended concepts should be validated through live observations and usability testing before implementation.",
+      ],
+    },
+  },
+  {
     slug: "freshpick",
     title: "UX/UI CASE STUDY – FRESHPICK GROCERY APP",
     subtitle: "Wireframes & Design Process | Renewed JioMart Experience",
